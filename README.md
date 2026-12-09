@@ -80,5 +80,7 @@ This repository contains three Python programming assignments designed to demons
    | mymath.py | 📦 Contains reusable mathematical functions |
    | main.py | 🚀 Imports and executes functions from mymath module |
    | README.md | 📖 Contains student and assignment details |
+
+   Submitted by: Pavithra - MITE Moodbidri, AI Section F
    
    
